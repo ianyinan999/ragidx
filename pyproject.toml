@@ -1,0 +1,9 @@
+[project]
+name = "ragidx"
+version = "0.1.0"
+description = "Keyword index for local notes with SQLite storage."
+requires-python = ">=3.11"
+authors = [{ name = "Ines Molina" }]
+
+[project.scripts]
+ragidx = "ragidx:main"
